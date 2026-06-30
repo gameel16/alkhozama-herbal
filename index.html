@@ -2,198 +2,70 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-    <meta name="description" content="عطارة ومحامص الخزامي - طلبات الأعشاب والمكسرات والقهوة والبهارات والعطورات والبخور في نجران" />
-    <meta name="keywords" content="عطارة, محامص, أعشاب, مكسرات, قهوة, بهارات, عطور, بخور, نجران" />
-    <meta name="author" content="جميل داوود" />
-    <title>عطارة ومحامص الخزامي</title>
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عطارة ومحامص الخزامى</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
     <!-- ===== HEADER ===== -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                <i class="fas fa-leaf"></i>
-                <span>عطارة ومحامص الخزامي</span>
-            </div>
-            
-            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="فتح القائمة">
-                <i class="fas fa-bars"></i>
-            </button>
-
-            <nav id="mainNav">
-                <button class="mobile-close" id="mobileClose" aria-label="إغلاق القائمة">
-                    <i class="fas fa-times"></i>
-                </button>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <i class="fas fa-seedling"></i>
+                <span>عطارة ومحامص الخزامى</span>
+            </a>
+            <nav class="header-nav">
                 <a href="#categories">الأقسام</a>
-                <a href="#custom-order">طلب مفتوح</a>
                 <a href="#location">الموقع</a>
+                <a href="https://wa.me/966507287517" target="_blank" class="btn btn-success btn-sm" style="padding:6px 18px; font-size:0.85rem;">
+                    <i class="fab fa-whatsapp"></i> واتساب
+                </a>
             </nav>
-
             <div class="header-actions">
-                <button class="cart-icon" id="cartIcon" aria-label="فتح السلة">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="cart-count" id="cartCount">0</span>
+                <button class="cart-btn" id="cartToggle" aria-label="فتح السلة">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
                 </button>
             </div>
         </div>
     </header>
 
     <!-- ===== HERO ===== -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1>عطارة ومحامص الخزامي</h1>
-                <p>أجود الأعشاب، المكسرات، القهوة، البهارات، والعطورات بلمسة عربية أصيلة وجودة لا تضاهى.</p>
-                <a href="#categories" class="btn-primary">
-                    <i class="fas fa-images"></i> اختر قسمك
-                </a>
-            </div>
-            <div class="hero-image">
-                <img src="images/her.jpg" alt="عطارة الخزامي" loading="lazy" />
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1><i class="fas fa-leaf"></i> عطارة ومحامص الخزامى</h1>
+            <p>أجود الأعشاب والبن والمكسرات والبهارات والعطورات في مكان واحد</p>
+            <div class="hero-buttons">
+                <a href="#categories" class="btn btn-primary"><i class="fas fa-store"></i> استعرض الأقسام</a>
+                <a href="https://wa.me/966507287517" target="_blank" class="btn btn-outline-light"><i class="fab fa-whatsapp"></i> اطلب الآن عبر واتساب</a>
             </div>
         </div>
     </section>
 
-    <!-- ===== CATEGORY SLIDER ===== -->
-    <section id="categories" class="category-slider" aria-label="أقسام العطارة">
+    <!-- ===== CATEGORIES ===== -->
+    <section class="section" id="categories">
         <div class="container">
-            <h2 class="section-title"><i class="fas fa-th-large"></i> أقسام العطارة</h2>
-            <div class="category-slider-wrapper" id="categorySlider">
-                <div class="category-item" data-section="herbs" data-title="أعشاب">
-                    <div class="category-image">
-                        <img src="images/her1.jpg" alt="أعشاب" loading="lazy" />
-                        <div class="category-overlay">
-                            <span class="category-name"><i class="fas fa-seedling"></i> أعشاب</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="category-item" data-section="nuts" data-title="مكسرات">
-                    <div class="category-image">
-                        <img src="images/her2.jpg" alt="مكسرات" loading="lazy" />
-                        <div class="category-overlay">
-                            <span class="category-name"><i class="fas fa-seedling"></i> مكسرات</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="category-item" data-section="coffee" data-title="قهوة">
-                    <div class="category-image">
-                        <img src="images/her3.jpg" alt="قهوة" loading="lazy" />
-                        <div class="category-overlay">
-                            <span class="category-name"><i class="fas fa-mug-hot"></i> قهوة</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="category-item" data-section="spices" data-title="بهارات">
-                    <div class="category-image">
-                        <img src="images/her4.jpg" alt="بهارات" loading="lazy" />
-                        <div class="category-overlay">
-                            <span class="category-name"><i class="fas fa-pepper"></i> بهارات</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="category-item" data-section="perfumes" data-title="عطور وبخور">
-                    <div class="category-image">
-                        <img src="images/her5.jpg" alt="عطور وبخور" loading="lazy" />
-                        <div class="category-overlay">
-                            <span class="category-name"><i class="fas fa-spa"></i> عطور وبخور</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <button class="slider-btn slider-prev" id="sliderPrev" aria-label="السابق">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-            <button class="slider-btn slider-next" id="sliderNext" aria-label="التالي">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-        </div>
-    </section>
-
-    <!-- ===== CUSTOM ORDER SECTION ===== -->
-    <section id="custom-order" class="section custom-order-section">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-pen-fancy"></i> طلب آخر مفتوح</h2>
-            <div class="order-form custom-order-form">
-                <div class="form-row">
-                    <div class="form-group form-group-full">
-                        <label>اسم المنتج / الطلب <span class="required">*</span></label>
-                        <input type="text" id="customProductName" placeholder="مثال: زعفران ناعم، خلطة خاصة، عطر مخصص" />
-                    </div>
-                    <div class="form-group">
-                        <label>القسم <span class="required">*</span></label>
-                        <select id="customProductCategory">
-                            <option value="استفسار">استفسار</option>
-                            <option value="أخرى" selected>أخرى</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label>الكمية</label>
-                        <input type="number" id="customProductQty" value="1" min="1" />
-                    </div>
-                    <div class="form-group">
-                        <label>الوحدة</label>
-                        <select id="customProductUnit">
-                            <option value="جرام">جرام</option>
-                            <option value="كيلو">كيلو</option>
-                            <option value="عدد">عدد</option>
-                            <option value="حبة">حبة</option>
-                            <option value="علبة">علبة</option>
-                            <option value="كيس">كيس</option>
-                            <option value="زجاجة">زجاجة</option>
-                        </select>
-                    </div>
-                    <div class="form-group form-group-full">
-                        <label>ملاحظات تفصيلية</label>
-                        <textarea id="customProductNote" placeholder="اكتب تفاصيل طلبك هنا: المواصفات، النوع، الكمية المطلوبة، أي معلومات إضافية"></textarea>
-                    </div>
-                    <div class="form-group form-group-action">
-                        <button class="btn-add-custom" id="addCustomProductBtn">
-                            <i class="fas fa-cart-plus"></i> إضافة للسلة
-                        </button>
-                    </div>
-                </div>
-                <div class="custom-hint">
-                    <i class="fas fa-info-circle"></i>
-                    <span>هذا القسم مخصص لأي طلب غير موجود في الأقسام أعلاه</span>
-                </div>
-            </div>
+            <h2 class="section-title">أقسام <span>متجرنا</span></h2>
+            <p class="section-sub">اختر القسم المناسب واكتشف تشكيلتنا الفاخرة</p>
+            <div class="categories-grid" id="categoriesGrid"></div>
         </div>
     </section>
 
     <!-- ===== LOCATION ===== -->
-    <section id="location" class="section">
+    <section class="section location-section" id="location">
         <div class="container">
-            <h2 class="section-title"><i class="fas fa-map-marker-alt"></i> موقعنا</h2>
-            <div class="map-section">
-                <div class="map-container">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3134.919102194993!2d44.23140335083008!3d17.578798294067383!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15fec325465b2175%3A0xf25e47de0e11daed!2z2LnYt9in2LHYqSDZiNmF2K3Yp9mF2LUg2KPYtNis2KfYsSDYp9mE2K7Ystin2YXZiQ!5e1!3m2!1sar!2ssa!4v1782301128499!5m2!1sar!2ssa" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-                        title="موقع عطارة ومحامص الخزامي على الخريطة">
-                    </iframe>
-                    
-                    <!-- ===== زر الانتقال إلى الخريطة ===== -->
-                    <a href="https://www.google.com/maps?q=نجران+حي+الفهد+شارع+صهيب+بن+سنان+عطارة+ومحامص+أشجار+الخزامى" 
-                       target="_blank" 
-                       class="btn-map-open" 
-                       id="openMapBtn">
-                        <i class="fas fa-external-link-alt"></i>
-                        <span>فتح الموقع على الخريطة</span>
-                        <i class="fas fa-chevron-left"></i>
-                    </a>
-                </div>
-                <div class="address" id="storeAddress">
-                    <i class="fas fa-location-dot"></i>
-                    نجران - حي الفهد - شارع صهيب بن سنان
-                </div>
+            <h2 class="section-title">موقع <span>المتجر</span></h2>
+            <p class="section-sub">تفضل بزيارتنا في أقرب فرع</p>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3134.919102194993!2d44.23140335083008!3d17.578798294067383!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15fec325465b2175%3A0xf25e47de0e11daed!2z2LnYt9in2LHYqSDZiNmF2K3Yp9mF2LUg2KPYtNis2KfYsSDYp9mE2K7Ystin2YXZiQ!5e1!3m2!1sar!2ssa!4v1782301128499!5m2!1sar!2ssa" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="address-text">
+                <i class="fas fa-map-pin"></i>
+                <span>العنوان: نجران - حي الفهد - شارع صهيب بن سنان</span>
             </div>
         </div>
     </section>
@@ -201,7 +73,7 @@
     <!-- ===== FOOTER ===== -->
     <footer>
         <div class="container">
-            <div class="brand"><i class="fas fa-leaf"></i> عطارة ومحامص الخزامي</div>
+            <div class="brand"><i class="fas fa-leaf"></i> عطارة ومحامص الخزامى</div>
             <div class="footer-contact">
                 <span><i class="fas fa-phone-alt"></i> 0507287517</span>
                 <div class="socials">
@@ -223,121 +95,63 @@
         </div>
     </footer>
 
-    <!-- ===== CART OVERLAY ===== -->
-    <div class="cart-overlay" id="cartOverlay">
-        <div class="cart-panel">
-            <div class="cart-header">
-                <h2><i class="fas fa-shopping-cart"></i> السلة</h2>
-                <button class="close-cart" id="closeCart" aria-label="إغلاق السلة">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            
-            <div id="cartItems"></div>
-            
+    <!-- ===== MODAL ===== -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <h2 id="modalTitle">اسم القسم</h2>
+            <p class="modal-sub" id="modalSub">أضف المنتج المطلوب</p>
+            <form id="modalForm">
+                <div class="form-group">
+                    <label for="productName">اسم المنتج</label>
+                    <input type="text" id="productName" placeholder="أدخل اسم المنتج" required />
+                </div>
+                <div class="form-group">
+                    <label for="productQty">الكمية</label>
+                    <input type="number" id="productQty" min="1" value="1" required />
+                </div>
+                <div class="form-group">
+                    <label for="productUnit">الوحدة</label>
+                    <select id="productUnit"></select>
+                </div>
+                <!-- الحقل الجديد: قيمة الوحدة (رقم اختياري) -->
+                <div class="form-group">
+                    <label for="unitValue">قيمة الوحدة (اختياري)</label>
+                    <input type="number" id="unitValue" placeholder="مثال: 500" min="0" step="any" />
+                    <small style="display:block; color:#888; font-size:0.8rem;">أدخل قيمة رقمية للوحدة مثل الوزن أو العدد</small>
+                </div>
+                <input type="hidden" id="categoryType" value="" />
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-primary" id="addToCartBtn"><i class="fas fa-cart-plus"></i> إضافة إلى السلة</button>
+                    <button type="button" class="btn btn-success" id="directOrderBtn"><i class="fab fa-whatsapp"></i> طلب مباشر</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== CART PANEL ===== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2><i class="fas fa-shopping-bag"></i> سلة المشتريات</h2>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty"><i class="fas fa-box-open"></i> السلة فارغة</div>
+        </div>
+        <div class="cart-footer">
+            <textarea id="cartNotes" placeholder="اكتب أي ملاحظة هنا"></textarea>
             <div class="delivery-options">
-                <h3><i class="fas fa-truck"></i> طريقة الاستلام</h3>
-                <div class="delivery-radio-group">
-                    <label class="delivery-radio">
-                        <input type="radio" name="deliveryMethod" value="توصيل" checked />
-                        <span class="radio-label">
-                            <i class="fas fa-truck"></i> توصيل
-                        </span>
-                    </label>
-                    <label class="delivery-radio">
-                        <input type="radio" name="deliveryMethod" value="استلام من المحل" />
-                        <span class="radio-label">
-                            <i class="fas fa-store"></i> استلام من المحل
-                        </span>
-                    </label>
-                </div>
-                <div class="delivery-address" id="deliveryAddressGroup">
-                    <label for="deliveryAddress">عنوان التوصيل</label>
-                    <input type="text" id="deliveryAddress" placeholder="اكتب عنوان التوصيل ورقم الجوال بالتفصيل" />
-                </div>
+                <label><input type="radio" name="delivery" value="توصيل" checked /> توصيل</label>
+                <label><input type="radio" name="delivery" value="استلام من المحل" /> استلام من المحل</label>
             </div>
-
-            <div class="cart-notes">
-                <label for="cartGeneralNote">ملاحظات عامة:</label>
-                <textarea id="cartGeneralNote" placeholder="مثال: طحن ناعم، بدون ملح، تغليف هدية"></textarea>
-            </div>
-
-            <div class="cart-total" id="cartTotal">المجموع: 0 منتج</div>
-
-            <div class="cart-actions">
-                <button class="btn-continue" id="continueShopping">
-                    <i class="fas fa-arrow-right"></i> متابعة
-                </button>
-                <button class="btn-clear" id="clearCart">
-                    <i class="fas fa-trash-alt"></i> إفراغ
-                </button>
-                <button class="btn-send" id="sendOrder">
-                    <i class="fab fa-whatsapp"></i> إرسال الطلب
-                </button>
-            </div>
+            <button class="btn btn-success" id="confirmOrderBtn"><i class="fab fa-whatsapp"></i> تأكيد الطلب</button>
         </div>
     </div>
 
-    <!-- ===== MODAL OVERLAY ===== -->
-    <div class="modal-overlay" id="modalOverlay">
-        <div class="modal-content">
-            <button class="modal-close" id="modalClose" aria-label="إغلاق">
-                <i class="fas fa-times"></i>
-            </button>
-            <div class="modal-header">
-                <div class="modal-icon" id="modalIcon">
-                    <i class="fas fa-seedling"></i>
-                </div>
-                <h2 id="modalTitle">أعشاب</h2>
-            </div>
-            <div class="modal-body">
-                <div class="modal-image">
-                    <img id="modalImage" src="" alt="صورة القسم" loading="lazy" />
-                </div>
-                <div class="modal-form">
-                    <div class="form-group">
-                        <label>اسم المنتج <span class="required">*</span></label>
-                        <input type="text" id="modalProductName" placeholder="مثال: بابونج، زعتر، نعناع" />
-                    </div>
-                    <div class="form-group" id="modalTypeGroup" style="display:none;">
-                        <label>نوع المنتج <span class="required">*</span></label>
-                        <input type="text" id="modalProductType" placeholder="عطر / بخور / دهن" />
-                    </div>
-                    <div class="form-row-modal">
-                        <div class="form-group">
-                            <label>الكمية</label>
-                            <input type="number" id="modalProductQty" value="1" min="1" />
-                        </div>
-                        <div class="form-group">
-                            <label>الوحدة</label>
-                            <select id="modalProductUnit">
-                                <option value="جرام">جرام</option>
-                                <option value="كيلو">كيلو</option>
-                                <option value="عدد">عدد</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label>ملاحظات</label>
-                        <textarea id="modalProductNote" placeholder="طحن ناعم، تغليف خاص، بدون إضافات"></textarea>
-                    </div>
-                    <button class="btn-add-custom" id="modalAddToCart">
-                        <i class="fas fa-cart-plus"></i> إضافة للسلة
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">تمت الإضافة</span></div>
 
-    <!-- ===== TOAST NOTIFICATION ===== -->
-    <div class="toast-notification" id="toastNotification" role="alert">
-        <div class="toast-content">
-            <i class="fas fa-check-circle"></i>
-            <span>تم إضافة المنتج إلى السلة</span>
-        </div>
-    </div>
-
-    <!-- ===== JavaScript ===== -->
-    <script src="js/script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
